@@ -38,7 +38,7 @@ group :development do
   # main を追うと lock の revision が手で上げるまで進まず、2026-11-13 に約 3 か月
   # 取り残されていた（#113）。上げるときは ginseng-style のタグの SHA に書き換える。
   gem 'ginseng-style', github: 'pooza/ginseng-style',
-    ref: '127c2854e76811eeec41e21c7bf262b4a527d2b7', require: false # v1.1.15
+    ref: '19506d0db19443974867f03849b6be1fcadf9c9e', require: false # v1.1.16
   # テスト (#25 / #26)。Ruby 4.0 では bundled gem も Gemfile に書かないと
   # bundle 配下で require できないため明示する。本番は
   # BUNDLE_WITHOUT=development なので本番には入らない。
